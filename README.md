@@ -1,4 +1,4 @@
-# Desarrollo de un Robot RoboSoccer
+# Desarrollo de un Robot Megazumo
 
 ## Información general
 
@@ -10,7 +10,7 @@
 
 ## Descripción del proyecto
 
-El proyecto consiste en el diseño y desarrollo de un robot RoboSoccer mediante el uso de un microcontrolador STM32. Se trabajará en la integración de los sistemas electrónicos, la programación, el control de motores y la estructura mecánica para lograr el funcionamiento del robot.
+El proyecto consiste en el diseño y desarrollo de un robot Megazumo mediante el uso de un microcontrolador STM32. Se trabajará en la integración de los sistemas electrónicos, la programación, el control de motores y la estructura mecánica para lograr el funcionamiento del robot.
 
 ## Objetivo
 
