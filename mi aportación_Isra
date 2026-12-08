@@ -1,0 +1,42 @@
+#include <stdio.h>
+
+static const char *clasificar(int pulso_us)
+{
+    if (pulso_us < 750 || pulso_us > 2250)
+    {
+        return "INVALIDO";
+    }
+
+    if (pulso_us < 1450)
+    {
+        return "NEGATIVO";
+    }
+
+    if (pulso_us > 1550)
+    {
+        return "POSITIVO";
+    }
+
+    return "NEUTRO";
+}
+
+int main(void)
+{
+    int casos[] = {
+        700, 1000, 1450, 1500,
+        1550, 2000, 2300
+    };
+
+    unsigned int i;
+
+    printf("DIAGNOSTICO DE SENAL RC\n");
+    printf("------------------------\n");
+
+    for (i = 0; i < sizeof(casos) / sizeof(casos[0]); i++)
+    {
+        printf("Pulso: %d us -> %s\n",
+               casos[i], clasificar(casos[i]));
+    }
+
+    return 0;
+}
